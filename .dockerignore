@@ -1,0 +1,8 @@
+# Ignorar el entorno virtual de desarrollo
+venv/
+
+# ¡LA CORRECCIÓN CLAVE! Ignorar el archivo de secretos
+.env
+
+# Ignorar la caché de Python
+__pycache__/

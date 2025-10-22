@@ -1,0 +1,11 @@
+# Entorno virtual
+venv/
+
+# Archivo de secretos
+.env
+
+# Archivos de caché de Python
+__pycache__/
+*.pyc
+# Ignorar el script de descarga de modelos
+download_models.py
