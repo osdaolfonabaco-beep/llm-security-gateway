@@ -1,6 +1,6 @@
 # 🚀 Project 2: "Superhuman" AI Security Gateway
 
-This project, part of the "10 Superhuman-Level Projects" strategy, is a production-grade, containerized security proxy built with Python (FastAPI) and Docker. It is designed to sit between an organization's users and any Large Language Model (LLM) like Claude, GPT, or Llama.
+This project is a production-grade, containerized security proxy built with Python (FastAPI) and Docker. It is designed to sit between an organization's users and any Large Language Model (LLM) like Claude, GPT, or Llama.
 
 This gateway solves one of the single greatest business fears in adopting Generative AI: **Security, Data Loss, and Compliance.** It intercepts and analyzes every prompt and response, acting as a "Guardia de IA" (AI Guard) to protect the enterprise.
 
